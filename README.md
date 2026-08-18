@@ -169,6 +169,12 @@ ggplotcli(p, canvas_type = "block")    # Block characters
 ggplotcli(p, canvas_type = "ascii")    # ASCII only
 ```
 
+> **Windows note:** The `braille` canvas needs a UTF-8 monospace terminal to
+> render cleanly. If it looks misaligned or "doubled" on Windows (e.g. in the
+> default `cmd.exe`/PowerShell console), run `chcp 65001` in your terminal or
+> fall back to `canvas_type = "block"` / `canvas_type = "ascii"`, which render
+> correctly in any terminal.
+
 ## Direct R6 Class Usage
 
 For lower-level control, use the `plotcli` R6 class directly:
